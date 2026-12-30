@@ -21,3 +21,11 @@ func _on_body_entered(body: Node2D) -> void:
 		get_tree().paused = false # revive...
 		print("[DEBUG PROCESS: area2d 'pipe' was entered by 'CharacterBody2D': unpaused the game.]")
 		
+
+
+func _on_score_body_entered(body: Node2D) -> void:
+	if body is CharacterBody2D:
+		print("[DEBUG PROCESS: area2d 'score' was entered by 'CharacterBody2D': updated score.]")
+		get_parent().add_score()
+		$score.queue_free()
+		print("[DEBUG PROCESS: area2d 'score' was entered by 'CharacterBody2D': deleted the score zone.]")
