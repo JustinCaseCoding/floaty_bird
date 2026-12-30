@@ -1,16 +1,19 @@
-[gd_scene format=3 uid="uid://ip8tsaxl6xdf"]
+[gd_scene format=3 uid="uid://j1tgafld6mvt"]
 
-[ext_resource type="Script" uid="uid://b5muthfoy71jy" path="res://scenes/bird.gd" id="1_kqhkv"]
+[ext_resource type="Script" uid="uid://1mv6nwrunky2" path="res://scripts/bird.gd" id="1_kqhkv"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_kqhkv"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l7ej2"]
+size = Vector2(40, 40)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=252151576]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1556206684]
 script = ExtResource("1_kqhkv")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1810867816]
-position = Vector2(10, 10)
-shape = SubResource("RectangleShape2D_kqhkv")
+[node name="ColorRect" type="ColorRect" parent="." unique_id=563630389]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 1, 1, 1)
 
-[node name="Polygon2D" type="Polygon2D" parent="." unique_id=300207382]
-color = Color(0, 0.6, 1, 1)
-polygon = PackedVector2Array(0, 0, 20, 0, 20, 20, 0, 20)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518282063]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_l7ej2")
+debug_color = Color(0.95849186, 0, 0.52949387, 0.41960785)

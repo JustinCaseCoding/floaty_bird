@@ -1,7 +1,24 @@
-[gd_scene format=3 uid="uid://krp0rndfh5jt"]
+[gd_scene format=3 uid="uid://c2pdsfhh36kux"]
 
-[ext_resource type="PackedScene" uid="uid://ip8tsaxl6xdf" path="res://scenes/bird.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://d4hble3gwfb2v" path="res://scenes/pipe.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://j1tgafld6mvt" path="res://scenes/bird.tscn" id="1_o5qli"]
 
-[node name="Node2D" type="Node2D" unique_id=837664406]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o5qli"]
+size = Vector2(1152, 20)
 
-[node name="CharacterBody2D" parent="." unique_id=252151576 instance=ExtResource("1_o5qli")]
+[node name="node2d" type="Node2D" unique_id=2120646383]
+
+[node name="pipe" parent="." unique_id=771938766 instance=ExtResource("1_0wfyh")]
+
+[node name="bird" parent="." unique_id=1556206684 instance=ExtResource("1_o5qli")]
+position = Vector2(250, 145)
+
+[node name="why_are_you_reading_my_node_names" type="StaticBody2D" parent="." unique_id=346394986]
+
+[node name="dont_fly" type="CollisionShape2D" parent="why_are_you_reading_my_node_names" unique_id=1523372711]
+position = Vector2(576, -10)
+shape = SubResource("RectangleShape2D_o5qli")
+
+[node name="dont_fall" type="CollisionShape2D" parent="why_are_you_reading_my_node_names" unique_id=993684975]
+position = Vector2(576, 658)
+shape = SubResource("RectangleShape2D_o5qli")
