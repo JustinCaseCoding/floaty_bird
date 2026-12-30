@@ -5,15 +5,15 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l7ej2"]
 size = Vector2(40, 40)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1556206684]
+[node name="cbody2d" type="CharacterBody2D" unique_id=1556206684]
 script = ExtResource("1_kqhkv")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=563630389]
+[node name="crect" type="ColorRect" parent="." unique_id=563630389]
 offset_right = 40.0
 offset_bottom = 40.0
 color = Color(0, 1, 1, 1)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518282063]
+[node name="cshape2d" type="CollisionShape2D" parent="." unique_id=518282063]
 position = Vector2(20, 20)
 shape = SubResource("RectangleShape2D_l7ej2")
 debug_color = Color(0.95849186, 0, 0.52949387, 0.41960785)
