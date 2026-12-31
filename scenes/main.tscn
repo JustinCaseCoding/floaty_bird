@@ -36,4 +36,25 @@ offset_bottom = 87.0
 theme_override_font_sizes/font_size = 54
 text = "0"
 
+[node name="ui_layer" type="CanvasLayer" parent="." unique_id=1663048371]
+process_mode = 3
+
+[node name="start" type="Button" parent="ui_layer" unique_id=1667544270]
+process_mode = 3
+offset_left = 35.0
+offset_top = 500.0
+offset_right = 252.0
+offset_bottom = 549.0
+text = "S T A R T  G A M E"
+
+[node name="quit" type="Button" parent="ui_layer" unique_id=1642255882]
+process_mode = 3
+offset_left = 33.0
+offset_top = 570.0
+offset_right = 252.0
+offset_bottom = 619.0
+text = "Q U I T  G A M E"
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="ui_layer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="ui_layer/quit" to="." method="_on_quit_pressed"]

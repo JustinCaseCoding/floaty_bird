@@ -1,5 +1,6 @@
-Label
+Button
 CanvasLayer
+Label
 CollisionShape2D
 Area2D
 Timer

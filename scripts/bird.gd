@@ -2,6 +2,9 @@ extends CharacterBody2D
 
 const JUMP_VELOCITY = -400.0
 # important: you have to set the focus on the windows by clicking it
+
+func _ready() -> void:
+	print("[DEBUG PROCESS: scene 'bird.tscn' is ready.]")
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta

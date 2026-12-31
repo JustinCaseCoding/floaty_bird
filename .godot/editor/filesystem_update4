@@ -1,1 +1,5 @@
-res://scenes/pipe.tscn
+res://scenes/main.tscn
+res://scenes/bird.tscn
+res://scripts/main.gd
+res://scripts/bird.gd
+res://scripts/pipe.gd

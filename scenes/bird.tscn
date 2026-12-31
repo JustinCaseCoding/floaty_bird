@@ -11,7 +11,7 @@ script = ExtResource("1_kqhkv")
 [node name="crect" type="ColorRect" parent="." unique_id=563630389]
 offset_right = 40.0
 offset_bottom = 40.0
-color = Color(0, 1, 1, 1)
+color = Color(0.647933, 0.38297057, 0.0075393934, 1)
 
 [node name="cshape2d" type="CollisionShape2D" parent="." unique_id=518282063]
 position = Vector2(20, 20)
