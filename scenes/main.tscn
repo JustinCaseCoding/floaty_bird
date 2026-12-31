@@ -36,6 +36,20 @@ offset_bottom = 87.0
 theme_override_font_sizes/font_size = 54
 text = "0"
 
+[node name="highscore_text" type="Label" parent="score_layer" unique_id=2103641069]
+offset_left = 35.0
+offset_top = 77.0
+offset_right = 131.0
+offset_bottom = 104.0
+text = "HIGHSCORE:"
+
+[node name="highscore" type="Label" parent="score_layer" unique_id=1763730148]
+offset_left = 139.0
+offset_top = 77.0
+offset_right = 179.0
+offset_bottom = 100.0
+text = "0"
+
 [node name="ui_layer" type="CanvasLayer" parent="." unique_id=1663048371]
 process_mode = 3
 
