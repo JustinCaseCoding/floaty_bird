@@ -1,6 +1,9 @@
 ### Game
 A very, very cheap version of 'Flappy Bird', but it's fun and you can make it in 20 minutes.
 
+### Website
+Play the game on https://justincasecoding.github.io/
+
 
 ### Screenshots
 <img width="1025" height="577" alt="image" src="https://github.com/user-attachments/assets/f63aa6fe-4a86-47b2-a37b-f0eff47673f4" />
