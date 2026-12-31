@@ -13,3 +13,10 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 
 	move_and_slide()
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventScreenTouch and event.is_pressed():
+		print("[DEBUG PROCESS: function '_input()': screen was touched.]")
+		Input.action_press("ui_accept")
+		Input.action_release("ui_accept")
+		print("[DEBUG PROCESS: function '_input()': 'ui_accept' via InputEventScreenTouch.]")
