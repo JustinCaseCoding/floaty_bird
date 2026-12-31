@@ -20,3 +20,6 @@ func _input(event: InputEvent) -> void:
 		Input.action_press("ui_accept")
 		Input.action_release("ui_accept")
 		print("[DEBUG PROCESS: function '_input()': 'ui_accept' via InputEventScreenTouch.]")
+	elif event is InputEventMouseButton and event.is_pressed() and event.button_index == MOUSE_BUTTON_LEFT:
+		velocity.y = JUMP_VELOCITY
+		print("[DEBUG PROCESS: function '_input()': 'velocity.y' was set via InputEventMouseButton.]")
