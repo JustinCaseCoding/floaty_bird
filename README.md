@@ -1,3 +1,12 @@
+### Game
+A very, very cheap version of 'Flappy Bird', but it's fun and you can make it in 20 minutes.
+
+
+### Screenshots
+<img width="1025" height="577" alt="image" src="https://github.com/user-attachments/assets/f63aa6fe-4a86-47b2-a37b-f0eff47673f4" />
+<img width="1025" height="577" alt="image" src="https://github.com/user-attachments/assets/1a304a7f-af21-4217-bf13-2aad65ef8133" />
+
+
 ### How to run on Linux
 
 1. Open your terminal in the download folder and make the file executable:
