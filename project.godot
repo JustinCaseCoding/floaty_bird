@@ -12,7 +12,7 @@ config_version=5
 
 config/name="FloatyBird"
 config/description="Very, very cheap copy of the original"
-config/version="v2"
+config/version="v3"
 run/main_scene="uid://c2pdsfhh36kux"
 config/features=PackedStringArray("4.8", "Mobile")
 boot_splash/bg_color=Color(0.4101347, 0.5311859, 1, 1)
